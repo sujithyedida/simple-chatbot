@@ -143,7 +143,9 @@ http://127.0.0.1:8000/docs
 ## Author
 
 **Sujith Sourya Yedida**
+
 Malaviya National Institute of Technology, Jaipur
+
 CSE Dept
 
 ---
